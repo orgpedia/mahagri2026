@@ -1,0 +1,19 @@
+[
+ {
+  "id": "indic-20261213T024730-0",
+  "model": "indic",
+  "service": "indic",
+  "handle": "batch_6eb2d105af6a43abb7d53837",
+  "keys": [
+   "e91de1edd6437eaca318e9e09f1f18518b9cb4134b3b6a50f158c705014cffc2"
+  ],
+  "files": [
+   "f_8b526f7eaaf4aed2"
+  ],
+  "sent_at": "2026-12-13T02:47:30.773981+00:00",
+  "state": "done",
+  "cost": 0.0504,
+  "closed_at": "2026-12-13T02:50:33.394663+00:00",
+  "answers": 1
+ }
+]

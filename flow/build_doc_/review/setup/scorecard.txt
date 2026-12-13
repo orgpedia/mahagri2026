@@ -1,0 +1,40 @@
+mahagri2026: 173 GRs read (0 set aside, left out)
+
+each cell: how many, and their share of the column's GRs (or of what the measure says, [of ...])
+
+                                                         all     before 2010       2010-2019       from 2020
+GRs                                                      173               0               0             173
+pages                                                    802               0               0             802
+pages read by OCR                                          5               0               0               5
+
+scans (a page with no text layer)                    0 (0%)               -               -          0 (0%) 
+legacy font or hidden text, read by OCR            1 (0.6%)               -               -        1 (0.6%) 
+pages read by OCR [of pages]                       5 (0.6%)               -               -        5 (0.6%) 
+words a page (median)                                   231               -               -             231 
+under 30 words a page                                0 (0%)               -               -          0 (0%) 
+characters not converted                          13 (7.5%)               -               -       13 (7.5%) 
+no subject                                         1 (0.6%)               -               -        1 (0.6%) 
+no order number                                    1 (0.6%)               -               -        1 (0.6%) 
+no order kind                                      1 (0.6%)               -               -        1 (0.6%) 
+no issue date                                      3 (1.7%)               -               -        3 (1.7%) 
+no GR code                                         2 (1.2%)               -               -        2 (1.2%) 
+no issue date, nor the portal's                      0 (0%)               -               -          0 (0%) 
+no decision section                                2 (1.2%)               -               -        2 (1.2%) 
+no masthead section                                1 (0.6%)               -               -        1 (0.6%) 
+no signature section                               4 (2.3%)               -               -        4 (2.3%) 
+a section found without its heading               12 (6.9%)               -               -       12 (6.9%) 
+with tables                                     132 (76.3%)               -               -     132 (76.3%) 
+a table cell spilling                              6 (3.5%)               -               -        6 (3.5%) 
+a scan's table not kept                              0 (0%)               -               -          0 (0%) 
+flagged: a sentence cut in two                    14 (8.1%)               -               -       14 (8.1%) 
+flagged: a table to check                          26 (15%)               -               -        26 (15%) 
+flagged: list lines read as one paragraph          2 (1.2%)               -               -        2 (1.2%) 
+flagged: suspect characters                      23 (13.3%)               -               -      23 (13.3%) 
+issue date = portal's date (of those read)      169 (99.4%)               -               -     169 (99.4%) 
+GR code = portal's code (of those read)                   -               -               -               - 
+
+(no other department's scorecard: nothing compared)
+  issue date differs from the portal's: 1 GRs (1 within a month), review/setup/scorecard/dates.tsv
+
+20 GRs for a person to mark (ok: y/n; note: what is wrong): review/setup/samples.tsv
+for a person to read: review/setup/scorecard.html

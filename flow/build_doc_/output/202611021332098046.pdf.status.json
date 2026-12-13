@@ -1,0 +1,11 @@
+{
+  "name": "202611021332098046.pdf",
+  "file_id": null,
+  "source": {
+    "path": "input/pdfs/2026-11/202611021332098046.pdf",
+    "sha256": "1176bfd0d5bcee417acef0a2f308802b06edf126f0efb4e94cbfcfcc144b0325",
+    "sha1": "MUOZBW35KT4NVWMZNENN3LG7QJ2I3V3X"
+  },
+  "status": "skipped",
+  "reason": "68 pages, over max_pages 20"
+}
